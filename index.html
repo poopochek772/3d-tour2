@@ -22,22 +22,32 @@ html, body, #container, #tourDIV, #panoDIV {
 @media only screen and (max-width: 768px) {
   #panoDIV div[style*="background"],
   #panoDIV div[style*="border-radius"],
-  #panoDIV div[style*="overflow"] {
-    max-width: 90vw !important;
+  #panoDIV div[style*="border"] {
+    max-width: 88vw !important;
+    margin-left: 10px !important;
+    padding: 12px 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  #panoDIV div[style*="overflow"],
+  #panoDIV div[style*="font-size"] {
+    max-width: 80vw !important;
+    width: auto !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
     box-sizing: border-box !important;
   }
 
   #panoDIV p, #panoDIV span, #panoDIV font, #panoDIV div[style*="font-size"] {
     font-size: 13px !important;
     line-height: 1.35 !important;
-    max-width: 100% !important;
     white-space: normal !important;
     word-wrap: break-word !important;
     overflow-wrap: break-word !important;
   }
 
   #panoDIV h1, #panoDIV h2, #panoDIV h3, #panoDIV b, #panoDIV strong {
-    font-size: 16px !important;
+    font-size: 15px !important;
     line-height: 1.25 !important;
   }
 }
@@ -58,15 +68,24 @@ function fixHeight() {
 function adaptMobile(k) {
   if (!k || !k.get("device.mobile")) return;
   var w = window.innerWidth || document.documentElement.clientWidth;
-  k.set("stagescale", w < 400 ? 0.75 : 0.85);
+  k.set("stagescale", w < 400 ? 0.72 : 0.82);
   k.set("control.touchtype", "drag2d");
   k.set("control.touchfriction", 0.87);
   if (k.get("view.fov") < 100) k.set("view.fov", 105);
   k.set("view.fovmax", 120);
+
+  var maxBoxW = Math.floor(w * 0.84);
   var c = k.get("layer.count");
   for (var i = 0; i < c; i++) {
     var lw = parseFloat(k.get("layer[" + i + "].width"));
-    if (!isNaN(lw) && lw > w * 0.9) k.set("layer[" + i + "].width", Math.floor(w * 0.90));
+    var lpw = parseFloat(k.get("layer[" + i + "].pixelwidth"));
+    if ((!isNaN(lw) && lw > maxBoxW) || (!isNaN(lpw) && lpw > maxBoxW)) {
+      k.set("layer[" + i + "].width", maxBoxW);
+    }
+    var lx = parseFloat(k.get("layer[" + i + "].x"));
+    if (!isNaN(lx) && lx < 10 && k.get("layer[" + i + "].align") === "left") {
+      k.set("layer[" + i + "].x", 14);
+    }
   }
 }
 
@@ -128,6 +147,7 @@ function loadPlayer(vr, s, t) {
         adaptMobile(k);
         k.set("events[mp].keep", true);
         k.set("events[mp].onnewpano", function() { adaptMobile(k); });
+        k.set("events[mp].onclick", function() { setTimeout(function() { adaptMobile(k); }, 80); });
       }
     });
   }
