@@ -68,13 +68,14 @@ function fixTextBoxes(k) {
 
   var stageW = k.get("stagewidth") || w;
   var maxFrameW = Math.floor(stageW * 0.88);
-  var maxTextW = maxFrameW - 28;
+  var maxTextW = Math.floor(maxFrameW * 0.78);
   var c = k.get("layer.count");
 
   for (var i = 0; i < c; i++) {
     var ltype = String(k.get("layer[" + i + "].type") || "");
     var lurl = String(k.get("layer[" + i + "].url") || "");
     var lhtml = String(k.get("layer[" + i + "].html") || "");
+    var lcss = String(k.get("layer[" + i + "].css") || "");
     var lw = parseFloat(k.get("layer[" + i + "].width"));
     var lpw = parseFloat(k.get("layer[" + i + "].pixelwidth"));
 
@@ -87,9 +88,15 @@ function fixTextBoxes(k) {
       if ((!isNaN(lw) && lw > maxTextW) || (!isNaN(lpw) && lpw > maxTextW)) {
         k.set("layer[" + i + "].width", maxTextW);
       }
+      if (lcss && lcss.indexOf("font-size") !== -1) {
+        var newCss = lcss
+          .replace(/font-size\s*:\s*(2[0-9]|3[0-9]|4[0-9])px/gi, "font-size:17px")
+          .replace(/font-size\s*:\s*(1[5-9])px/gi, "font-size:13px");
+        if (newCss !== lcss) k.set("layer[" + i + "].css", newCss);
+      }
       if (lhtml && lhtml.indexOf("font-size") !== -1) {
         var newHtml = lhtml
-          .replace(/font-size\s*:\s*(2[0-9]|3[0-9]|4[0-9])px/gi, "font-size:16px")
+          .replace(/font-size\s*:\s*(2[0-9]|3[0-9]|4[0-9])px/gi, "font-size:17px")
           .replace(/font-size\s*:\s*(1[5-9])px/gi, "font-size:13px");
         if (newHtml !== lhtml) k.set("layer[" + i + "].html", newHtml);
       }
