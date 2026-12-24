@@ -20,31 +20,36 @@ html, body, #container, #tourDIV, #panoDIV {
 }
 
 @media only screen and (max-width: 768px) {
-  .kolorBox, .ui-dialog {
-    max-width: 90vw !important;
-    left: 5vw !important;
-    box-sizing: border-box !important;
-  }
-  .kolorBox-content, .ui-dialog-content {
-    max-width: 100% !important;
-    max-height: 75vh !important;
-    overflow-y: auto !important;
-    padding: 10px 12px !important;
-    font-size: 13px !important;
-    line-height: 1.35 !important;
-    word-wrap: break-word !important;
-    box-sizing: border-box !important;
-  }
-  .kolorBox-content *, .ui-dialog-content * {
-    max-width: 100% !important;
+  #panoDIV p, #panoDIV span, #panoDIV font, #panoDIV li {
     font-size: 13px !important;
     line-height: 1.35 !important;
     white-space: normal !important;
     word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+    box-sizing: border-box !important;
+    max-width: 100% !important;
   }
-  .kolorBox h1, .kolorBox h2, .kolorBox h3, .ui-dialog-title {
-    font-size: 15px !important;
+
+  #panoDIV h1, #panoDIV h2, #panoDIV h3, #panoDIV b, #panoDIV strong {
+    font-size: 16px !important;
     line-height: 1.25 !important;
+    white-space: normal !important;
+    word-wrap: break-word !important;
+    box-sizing: border-box !important;
+    max-width: 100% !important;
+  }
+
+  .kolorBox, .ui-dialog {
+    max-width: 92vw !important;
+    left: 4vw !important;
+    box-sizing: border-box !important;
+  }
+  .kolorBox-content, .ui-dialog-content {
+    max-width: 100% !important;
+    max-height: 78vh !important;
+    overflow-y: auto !important;
+    padding: 12px !important;
+    box-sizing: border-box !important;
   }
 }
 </style>
@@ -67,8 +72,8 @@ function fixTextBoxes(k) {
   if (w > 768) return;
 
   var stageW = k.get("stagewidth") || w;
-  var maxFrameW = Math.floor(stageW * 0.88);
-  var maxTextW = Math.floor(maxFrameW * 0.78);
+  var cardW = Math.floor(stageW * 0.90);
+  var innerW = cardW - 28;
   var c = k.get("layer.count");
 
   for (var i = 0; i < c; i++) {
@@ -76,6 +81,7 @@ function fixTextBoxes(k) {
     var lurl = String(k.get("layer[" + i + "].url") || "");
     var lhtml = String(k.get("layer[" + i + "].html") || "");
     var lcss = String(k.get("layer[" + i + "].css") || "");
+    var lparent = String(k.get("layer[" + i + "].parent") || "");
     var lw = parseFloat(k.get("layer[" + i + "].width"));
     var lpw = parseFloat(k.get("layer[" + i + "].pixelwidth"));
 
@@ -85,23 +91,48 @@ function fixTextBoxes(k) {
       k.set("layer[" + i + "].wordwrap", true);
       k.set("layer[" + i + "].autowidth", false);
       k.set("layer[" + i + "].autoheight", true);
-      if ((!isNaN(lw) && lw > maxTextW) || (!isNaN(lpw) && lpw > maxTextW)) {
-        k.set("layer[" + i + "].width", maxTextW);
+      k.set("layer[" + i + "].width", innerW);
+      k.set("layer[" + i + "].padding", "8 10 8 10");
+
+      if (lparent && lparent !== "STAGE") {
+        k.set("layer[" + i + "].align", "top");
+        k.set("layer[" + i + "].edge", "top");
+        k.set("layer[" + i + "].x", 0);
       }
+
       if (lcss && lcss.indexOf("font-size") !== -1) {
         var newCss = lcss
-          .replace(/font-size\s*:\s*(2[0-9]|3[0-9]|4[0-9])px/gi, "font-size:17px")
-          .replace(/font-size\s*:\s*(1[5-9])px/gi, "font-size:13px");
+          .replace(/font-size\s*:\s*(2[0-9]|3[0-9]|4[0-9])px/gi, "font-size:16px")
+          .replace(/font-size\s*:\s*(1[4-9])px/gi, "font-size:13px");
         if (newCss !== lcss) k.set("layer[" + i + "].css", newCss);
       }
       if (lhtml && lhtml.indexOf("font-size") !== -1) {
         var newHtml = lhtml
-          .replace(/font-size\s*:\s*(2[0-9]|3[0-9]|4[0-9])px/gi, "font-size:17px")
-          .replace(/font-size\s*:\s*(1[5-9])px/gi, "font-size:13px");
+          .replace(/font-size\s*:\s*(2[0-9]|3[0-9]|4[0-9])px/gi, "font-size:16px")
+          .replace(/font-size\s*:\s*(1[4-9])px/gi, "font-size:13px");
         if (newHtml !== lhtml) k.set("layer[" + i + "].html", newHtml);
       }
-    } else if ((!isNaN(lw) && lw > maxFrameW && lw < stageW * 0.98) || (!isNaN(lpw) && lpw > maxFrameW && lpw < stageW * 0.98)) {
-      k.set("layer[" + i + "].width", maxFrameW);
+    } else if (lparent && lparent !== "STAGE" && ((!isNaN(lw) && lw > 140) || (!isNaN(lpw) && lpw > 140))) {
+      k.set("layer[" + i + "].width", innerW);
+      k.set("layer[" + i + "].height", "prop");
+      k.set("layer[" + i + "].align", "bottom");
+      k.set("layer[" + i + "].edge", "bottom");
+      k.set("layer[" + i + "].x", 0);
+      k.set("layer[" + i + "].y", 14);
+    } else if ((!isNaN(lw) && lw > cardW && lw < stageW * 0.98) || (!isNaN(lpw) && lpw > cardW && lpw < stageW * 0.98)) {
+      k.set("layer[" + i + "].width", cardW);
+      k.set("layer[" + i + "].align", "center");
+      k.set("layer[" + i + "].x", 0);
+    }
+  }
+
+  var textNodes = document.querySelectorAll('#panoDIV p, #panoDIV h1, #panoDIV h2');
+  for (var j = 0; j < textNodes.length; j++) {
+    var box = textNodes[j].parentElement;
+    if (box && box.id !== 'panoDIV') {
+      box.style.boxSizing = 'border-box';
+      box.style.maxWidth = '100%';
+      box.style.paddingRight = '14px';
     }
   }
 }
@@ -138,7 +169,7 @@ jQuery(document).ready(function() {
       var p = document.getElementById('krpanoSWFObject');
       if (p && p.get) fixTextBoxes(p);
     }
-  }, 400);
+  }, 300);
 });
 
 function accessWebVr(s, t) {
