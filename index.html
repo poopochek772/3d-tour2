@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8" />
 <title>3D-тур по Кванториуму</title>
-<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui, viewport-fit=cover" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<meta name="mobile-web-app-capable" content="yes" />
 <style>
-* { padding: 0; margin: 0; }
+* { padding: 0; margin: 0; box-sizing: border-box; }
 html, body, #container, #tourDIV, #panoDIV {
   height: 100%;
   width: 100%;
@@ -50,7 +50,7 @@ html, body, #container, #tourDIV, #panoDIV {
 <script src="indexdata/graphics/KolorBootstrap.js"></script>
 <script>
 function fixHeight() {
-  var h = window.innerHeight  jQuery(window).height()  '100%';
+  var h = window.innerHeight || jQuery(window).height() || '100%';
   jQuery('html, body, #container, #tourDIV, #panoDIV').css('height', h);
   window.scrollTo(0, 0);
 }
@@ -58,20 +58,15 @@ function fixHeight() {
 function adaptMobile(k) {
   if (!k || !k.get("device.mobile")) return;
   var w = window.innerWidth || document.documentElement.clientWidth;
-  k.set("stagescale", w < 400 ? 0.72 : 0.82);
+  k.set("stagescale", w < 400 ? 0.75 : 0.85);
   k.set("control.touchtype", "drag2d");
   k.set("control.touchfriction", 0.87);
   if (k.get("view.fov") < 100) k.set("view.fov", 105);
   k.set("view.fovmax", 120);
-
-  var maxBoxW = Math.floor(w * 0.88);
   var c = k.get("layer.count");
   for (var i = 0; i < c; i++) {
     var lw = parseFloat(k.get("layer[" + i + "].width"));
-    var lpw = parseFloat(k.get("layer[" + i + "].pixelwidth"));
-    if ((!isNaN(lw) && lw > maxBoxW) || (!isNaN(lpw) && lpw > maxBoxW)) {
-      k.set("layer[" + i + "].width", maxBoxW);
-    }
+    if (!isNaN(lw) && lw > w * 0.9) k.set("layer[" + i + "].width", Math.floor(w * 0.92));
   }
 }
 
