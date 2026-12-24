@@ -20,53 +20,25 @@ html, body, #container, #tourDIV, #panoDIV {
 }
 
 @media only screen and (max-width: 768px) {
-  #tourDIV > div:not(#panoDIV) {
-    max-width: 92vw !important;
-    left: 4vw !important;
-    right: 4vw !important;
+  #panoDIV div[style*="background"],
+  #panoDIV div[style*="border-radius"],
+  #panoDIV div[style*="overflow"] {
+    max-width: 90vw !important;
     box-sizing: border-box !important;
-    padding: 12px 14px !important;
   }
 
-  #tourDIV > div:not(#panoDIV) div,
-  #tourDIV > div:not(#panoDIV) p,
-  #tourDIV > div:not(#panoDIV) span,
-  #tourDIV > div:not(#panoDIV) li,
-  .kolorBox, .kolorBox-content, .ui-dialog, .ui-dialog-content {
+  #panoDIV p, #panoDIV span, #panoDIV font, #panoDIV div[style*="font-size"] {
+    font-size: 14px !important;
+    line-height: 1.35 !important;
     max-width: 100% !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
     white-space: normal !important;
     word-wrap: break-word !important;
     overflow-wrap: break-word !important;
-    font-size: 14px !important;
-    line-height: 1.35 !important;
-    padding-left: 0 !important;
-    padding-right: 0 !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
   }
 
-  #tourDIV > div:not(#panoDIV) h1,
-  #tourDIV > div:not(#panoDIV) h2,
-  #tourDIV > div:not(#panoDIV) h3,
-  .kolorBox h1, .kolorBox h2, .kolorBox h3, .ui-dialog-title {
-    font-size: 18px !important;
+  #panoDIV h1, #panoDIV h2, #panoDIV h3, #panoDIV b, #panoDIV strong {
+    font-size: 17px !important;
     line-height: 1.25 !important;
-    margin-bottom: 10px !important;
-    white-space: normal !important;
-    word-wrap: break-word !important;
-  }
-
-  #tourDIV > div:not(#panoDIV) {
-    max-height: 76vh !important;
-    overflow-y: auto !important;
-    -webkit-overflow-scrolling: touch !important;
-  }
-
-  #tourDIV > div:not(#panoDIV) img {
-    height: auto !important;
-    max-width: 100% !important;
   }
 }
 </style>
@@ -95,8 +67,10 @@ function adaptMobile(k) {
   var maxBoxW = Math.floor(w * 0.88);
   var c = k.get("layer.count");
   for (var i = 0; i < c; i++) {
-    var ltype = k.get("layer[" + i + "].type");
+    var lname = String(k.get("layer[" + i + "].name") || "");
+    var ltype = String(k.get("layer[" + i + "].type") || "");
     var lurl = String(k.get("layer[" + i + "].url") || "");
+    var lhtml = String(k.get("layer[" + i + "].html") || "");
     var lw = parseFloat(k.get("layer[" + i + "].width"));
     var lpw = parseFloat(k.get("layer[" + i + "].pixelwidth"));
 
@@ -104,17 +78,23 @@ function adaptMobile(k) {
       k.set("layer[" + i + "].width", maxBoxW);
     }
 
-    if (ltype === "text" || lurl.indexOf("textfield") !== -1) {
+    if (ltype === "text"  lurl.indexOf("textfield") !== -1  lhtml.length > 0  lname.indexOf("text") !== -1  lname.indexOf("info") !== -1) {
       k.set("layer[" + i + "].wordwrap", true);
       k.set("layer[" + i + "].autowidth", false);
       k.set("layer[" + i + "].autoheight", true);
-      if (!isNaN(lw) && lw > maxBoxW - 24) {
-        k.set("layer[" + i + "].width", maxBoxW - 24);
+      k.set("layer[" + i + "].padding", "10 14 10 14");
+      if (!isNaN(lw) && lw > maxBoxW - 20) {
+        k.set("layer[" + i + "].width", maxBoxW - 20);
+      }
+      if (lhtml && lhtml.indexOf("font-size") !== -1) {
+        var cleanHtml = lhtml.replace(/font-size\s*:\s*\d+px/gi, "font-size:14px");
+        k.set("layer[" + i + "].html", cleanHtml);
       }
     }
   }
 }
-  jQuery(document).ready(function() {
+
+jQuery(document).ready(function() {
   window.addEventListener("load", fixHeight);
   window.addEventListener("resize", function() {
     fixHeight();
@@ -129,6 +109,15 @@ function adaptMobile(k) {
     }, 200);
   });
   setTimeout(fixHeight, 10);
+  /* Перехват появления любого текстового блока внутри плеера */
+  var observer = new MutationObserver(function() {
+    if (window.innerWidth <= 768) {
+      var p = document.getElementById('krpanoSWFObject');
+      if (p && p.get) adaptMobile(p);
+    }
+  });
+  var targetNode = document.getElementById('panoDIV');
+  if (targetNode) observer.observe(targetNode, { childList: true, subtree: true });
 });
 
 function accessWebVr(s, t) {
@@ -172,7 +161,7 @@ function loadPlayer(vr, s, t) {
         adaptMobile(k);
         k.set("events[mp].keep", true);
         k.set("events[mp].onnewpano", function() { adaptMobile(k); });
-        k.set("events[mp].onclick", function() { setTimeout(function() { adaptMobile(k); }, 100); });
+        k.set("events[mp].onclick", function() { setTimeout(function() { adaptMobile(k); }, 50); });
       }
     });
   }
