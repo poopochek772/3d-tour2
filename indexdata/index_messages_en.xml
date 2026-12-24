@@ -1,0 +1,1299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+
+  <data name="en_project_title"><![CDATA[New Project]]></data>
+
+
+  <data name="en_panogroup37_title"><![CDATA[коридор]]></data>
+
+  <data name="en_pano36_title"><![CDATA[1 - вход]]></data>
+  <data name="en_pano40_title"><![CDATA[2 - продолжение коридора]]></data>
+  <data name="en_pano41_title"><![CDATA[3 - продолжение коридора]]></data>
+  <data name="en_pano42_title"><![CDATA[4 - продолжение коридора]]></data>
+  <data name="en_pano43_title"><![CDATA[5 - конец коридора]]></data>
+
+  <data name="en_panogroup108_title"><![CDATA[кабинет лазерных технологий]]></data>
+
+  <data name="en_pano97_title"><![CDATA[лаз 1]]></data>
+  <data name="en_pano98_title"><![CDATA[лаз2]]></data>
+
+  <data name="en_panogroup106_title"><![CDATA[fab lab]]></data>
+
+  <data name="en_pano95_title"><![CDATA[1 фаблаб]]></data>
+  <data name="en_pano94_title"><![CDATA[2 фаблаб]]></data>
+  <data name="en_pano93_title"><![CDATA[3 фаблаб]]></data>
+
+  <data name="en_panogroup144_title"><![CDATA[коворкинг 1]]></data>
+
+  <data name="en_pano99_title"><![CDATA[коворкинг 1]]></data>
+
+  <data name="en_panogroup107_title"><![CDATA[коворкинг 2]]></data>
+
+  <data name="en_pano96_title"><![CDATA[коворкинг 2]]></data>
+
+  <data name="en_panogroup103_title"><![CDATA[интерактивное пространство]]></data>
+
+  <data name="en_pano92_title"><![CDATA[1 интр ближ]]></data>
+  <data name="en_pano91_title"><![CDATA[1 интр дальн]]></data>
+  <data name="en_pano90_title"><![CDATA[2 интр дал]]></data>
+  <data name="en_pano89_title"><![CDATA[2 интр ближ]]></data>
+
+
+	<data name="en_spotmap654_tooltip"><![CDATA[1 - вход]]></data>
+	<data name="en_spotmap655_tooltip"><![CDATA[2 - продолжение коридора]]></data>
+	<data name="en_spotmap656_tooltip"><![CDATA[3 - продолжение коридора]]></data>
+	<data name="en_spotmap657_tooltip"><![CDATA[4 - продолжение коридора]]></data>
+	<data name="en_spotmap658_tooltip"><![CDATA[5 - конец коридора]]></data>
+	<data name="en_spotmap659_tooltip"><![CDATA[лаз 1]]></data>
+	<data name="en_spotmap660_tooltip"><![CDATA[лаз2]]></data>
+	<data name="en_spotmap661_tooltip"><![CDATA[1 фаблаб]]></data>
+	<data name="en_spotmap662_tooltip"><![CDATA[2 фаблаб]]></data>
+	<data name="en_spotmap663_tooltip"><![CDATA[3 фаблаб]]></data>
+	<data name="en_spotmap664_tooltip"><![CDATA[коворкинг 1]]></data>
+	<data name="en_spotmap665_tooltip"><![CDATA[коворкинг 2]]></data>
+	<data name="en_spotmap666_tooltip"><![CDATA[1 интр дальн]]></data>
+	<data name="en_spotmap667_tooltip"><![CDATA[2 интр ближ]]></data>
+
+
+
+
+  <data name="en_gallery4close_text"><![CDATA[Close]]></data>
+  <data name="en_gallery4picture_title0"><![CDATA[]]></data>
+  <data name="en_gallery4picture_caption0"><![CDATA[]]></data>
+  <data name="en_controlBar_dockedThumbnailsautorotateOnTip"><![CDATA[Начать авторотацию]]></data>
+  <data name="en_controlBar_dockedThumbnailsautorotateOffTip"><![CDATA[Остановить авторотацию]]></data>
+  <data name="en_controlBar_dockedThumbnailsautotourOnTip"><![CDATA[Начать автоматический тур]]></data>
+  <data name="en_controlBar_dockedThumbnailsautotourOffTip"><![CDATA[Остановить автоматический тур]]></data>
+  <data name="en_controlBar_dockedThumbnailsshowSpotsTip"><![CDATA[Показывать точки]]></data>
+  <data name="en_controlBar_dockedThumbnailshideSpotsTip"><![CDATA[Скрывать точки]]></data>
+  <data name="en_controlBar_dockedThumbnailsdisplayFloorplanTip"><![CDATA[Показать план этажа]]></data>
+  <data name="en_controlBar_dockedThumbnailshideFloorplanTip"><![CDATA[Скрыть план этажа]]></data>
+  <data name="en_controlBar_dockedThumbnailsdisplayHelpTip"><![CDATA[Показать экран справки]]></data>
+  <data name="en_controlBar_dockedThumbnailshideHelpTip"><![CDATA[Скрыть экран справки]]></data>
+  <data name="en_controlBar_dockedThumbnailsctrlmodeDragTip"><![CDATA[Изменить режим управления]]></data>
+  <data name="en_controlBar_dockedThumbnailsctrlmodeMoveTip"><![CDATA[Изменить режим управления]]></data>
+  <data name="en_galleryclose_text"><![CDATA[Close]]></data>
+  <data name="en_gallerypicture_title0"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption0"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Правильный додекаэдр
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Додекаэдр — это не просто геометрическая фигура, а один из пяти совершенных
+  правильных многогранников, известных ещё с античных времён.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Его строгая красота заключена в двенадцати гранях, каждая из которых
+  представляет собой правильный пятиугольник.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Это число придаёт форме особую гармонию, ведь в природе пентагон ассоциируется
+  с таинственными пропорциями золотого сечения.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  В каждой из двадцати вершин сходятся ровно три пятиугольные грани. Тридцать
+  рёбер образуют прочный, замкнутый каркас, делающий додекаэдр символом
+  завершённости.
+</div>]]></data>
+  <data name="en_gallerypicture_title1"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption1"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Механическая цепочка: от шестерни к системе
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот интерактивный стенд —
+  живое воплощение инженерной логики. Перед вами модульный
+  конструктор, состоящий из перфорированного основания и набора шестерней
+  различного диаметра.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  В отличие от закрытых механизмов, здесь всё на виду: вы можете проследить путь
+  энергии от первого движения руки до самого дальнего элемента цепи.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong
+    >Экспонат демонстрирует фундаментальные принципы классической
+    механики:</strong
+  >
+  передачу движения — как вращение одного элемента заставляет работать всю
+  систему.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Изменение скорости и силы:</strong> как большие и малые шестерни
+  взаимодействуют, чтобы увеличить скорость или усилить мощность.
+</div>]]></data>
+  <data name="en_gallerypicture_title2"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption2"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Параметрический стеллаж
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами не просто предмет мебели, а результат слияния математического
+  алгоритма и современного дизайна.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот стеллаж представляет собой сложную параметрическую структуру, где каждая
+  ячейка имеет уникальную форму, продиктованную законами геометрии, а не
+  привычной сеткой прямых углов.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Центральное место занимает правильный шестиугольник (гексагон), от которого,
+  словно лучи или трещины на кристалле, расходятся асимметричные линии.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Такая конструкция демонстрирует возможности цифрового производства — от
+  3D-модели до лазерной или фрезерной резки.
+</div>]]></data>
+  <data name="en_gallerypicture_title3"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption3"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Музейный стеллаж идей: от прототипа к артефакту
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот экспонат —
+  систематизированная выставка прототипов и проектов, созданных
+  воспитанниками детского технопарка «Кванториум».
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Он служит витриной, объединяющей инженерную мысль, цифровое производство и
+  прикладное искусство.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>На полках представлены образцы:</strong> лазерная резка и гравировка —
+  деревянные модели механизмов, художественные панно и декоративные объекты.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>3D-моделирование и печать:</strong> детали сложной формы из пластика,
+  например синие структурные элементы.
+</div>]]></data>
+  <data name="en_gallerypicture_title4"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption4"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Spies in Disguise: Искусство цифровой иллюстрации
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами графическая работа —
+  паттерн из забавных персонажей-голубей, каждый из которых
+  обладает уникальным характером и аксессуарами.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот экспонат представляет результат работы в области цифрового рисования и
+  создания персонажей (Character Design).
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Работа выполнена в стилистике современного анимационного дизайна с
+  использованием графического планшета. Персонажи распределены по холсту в
+  динамичном хаосе.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Ограниченная цветовая палитра с яркими акцентами (галстуки-бабочки, элементы
+  одежды) делает изображение графичным и запоминающимся.
+</div>]]></data>
+  <data name="en_gallerypicture_title5"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption5"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Творческая мастерская РГПУ: прототип инженерного мышления
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Это фрагмент творческого пространства —
+  <strong
+    >мастерской Технопарка универсальных педагогических компетенций РГПУ им. А.
+    И. Герцена</strong
+  >.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Стенд демонстрирует не просто набор инструментов, а философию синтеза
+  теоретического обучения и практического творчества.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  В центре экспозиции, на деревянном основании, расположена надпись «РГПУ»,
+  выполненная на лазерном станке.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Вокруг неё, в продуманном порядке, размещены как классические ручные
+  инструменты, так и современные средства производства.
+</div>
+]]></data>
+  <data name="en_gallerypicture_title6"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption6"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Экспериментальный модуль хранения
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот экспонат — образец современного функционального искусства, сочетающий
+  строгую геометрию форм и свободную экспрессию цвета.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Модуль выполнен в технике лазерной резки с последующим нанесением абстрактного
+  градиентного паттерна.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Конструкция выделяется тремя трапециевидными нишами, создающими динамичный
+  визуальный ритм.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Поверхность оформлена в ярких неоновых оттенках жёлтого и бирюзового с
+  эффектом «набрызга», что превращает обычный предмет мебели в самодостаточный
+  арт-объект.
+</div>]]></data>
+  <data name="en_gallerypicture_title7"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption7"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Кинетическая скульптура
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами действующая модель сложного механизма, полностью выполненная из
+  прозрачного акрила (оргстекла).
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  В центре композиции — система зубчатых колёс и валов, которая приводится в
+  движение механическим или электрическим приводом.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Использование прозрачного материала — намеренный художественный и
+  функциональный ход. Он позволяет увидеть «внутреннюю жизнь» машины.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Каждая деталь, от большой ведущей шестерни до малых передаточных звеньев,
+  вырезана с прецизионной точностью на лазерном станке.
+</div>
+]]></data>
+  <data name="en_gallerypicture_title8"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption8"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Аквапоника: замкнутая экосистема будущего
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами действующая модель аквапонической установки —
+  высокотехнологичного комплекса, где слиты воедино аквариумистика и
+  растениеводство.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Конструкция выполнена из прозрачного акрила методом прецизионной сборки, что
+  позволяет детально рассмотреть каждый уровень искусственной биосистемы.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Система работает по принципу симбиоза:</strong> нижний ярус — аквариум
+  с живыми рыбами, продукты жизнедеятельности которых служат естественным
+  удобрением.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Верхний ярус:</strong> гидропонная площадка с зелёными растениями.
+  Корни очищают воду, поглощая питательные вещества, после чего очищенная вода
+  возвращается к рыбам.
+</div>]]></data>
+  <data name="en_gallerypicture_title9"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption9"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Гексагональная стойка
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами демонстрационная стойка, выполненная в форме правильного
+  восьмигранника.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Экспонат служит примером функционального дизайна, где форма продиктована
+  задачами презентации и устойчивости.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Конструкция состоит из глубокой чаши на высоком основании, усиленном
+  элегантными изогнутыми стяжками.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Особое внимание уделено геометрии опор: их арочная форма не только придаёт
+  объекту визуальную лёгкость, но и равномерно распределяет нагрузку.
+</div>
+]]></data>
+  <data name="en_gallerypicture_title10"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption10"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Космическая лаборатория: Моделирование орбит
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами интерактивная установка для изучения механики небесных тел и
+  волновых процессов.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Экспозиция состоит из нескольких функциональных модулей, созданных с
+  применением аддитивных технологий (3D-печати) и прецизионной электроники.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Ключевые элементы инсталляции:</strong> теллурий (модель планетной
+  системы) — яркая оранжевая структура на заднем плане.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Волновой генератор:</strong> лабораторный прибор, подключённый к
+  дисковому излучателю, позволяет визуализировать звуковые колебания или
+  резонансные явления.
+</div>]]></data>
+  <data name="en_gallerypicture_title11"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption11"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Индустриальный светильник
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами авторский осветительный прибор, выполненный в стиле индастриал или
+  лофт.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Экспонат представляет собой синтез грубых промышленных форм и тёплого, мягкого
+  свечения.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  В центре композиции находится лампа Эдисона с открытой спиралью, защищённая
+  прозрачной колбой.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Абажур выполнен из необработанного металла с характерными заклёпками,
+  подчёркивающими «грубый» промышленный характер.
+</div>
+]]></data>
+  <data name="en_gallerypicture_title12"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption12"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Архитектурно-инженерная модель
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами детальная реплика Эйфелевой башни, выполненная из прозрачного
+  акрила.
+</div>
+<div style="font-size: 18px; margin-bottom: 18px">
+  Модель демонстрирует сложную решётчатую структуру оригинала, воссозданную с
+  помощью лазерной резки, что позволяет оценить ритм и симметрию каждой фермы.
+</div>
+<div style="font-size: 18px; margin-bottom: 18px">
+  Вершина башни дополнена горизонтальной стрелой, превращающей её в подобие
+  подъёмного крана с подвешенным грузом.
+</div>
+<div style="font-size: 18px; margin-bottom: 18px">
+  Инсталляция размещена на массивном тёмном основании в окружении информационных
+  портретов и флагов, создающих атмосферу исторического и технического
+  исследования.
+</div>]]></data>
+  <data name="en_gallerypicture_title13"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption13"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Термический модуль: Печь Brother
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот экспонат представляет собой промышленное оборудование — муфельную или
+  сушильную печь Brother, установленную на мобильном основании с блоком
+  управления.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Прибор оснащён цифровым дисплеем для точного контроля температуры и времени
+  процесса.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Печь используется для термической обработки материалов, сушки и обжига изделий
+  в лабораторных условиях.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Мобильное основание позволяет легко перемещать печь в нужную зону мастерской.
+</div>]]></data>
+  <data name="en_gallerypicture_title14"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption14"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Зона финишной обработки
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот сегмент экспозиции посвящён этапам постабработки и подготовки изделий.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Здесь представлены:</strong> система хранения и защиты — синяя
+  перфорированная панель с эргономично размещённым ручным инструментом.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Резательное оборудование:</strong> механический сабельный резак для
+  точной работы с листовыми материалами.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Ламинатор:</strong> устройство для нанесения защитных покрытий на
+  графические материалы и схемы.
+</div>]]></data>
+  <data name="en_gallerypicture_title15"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption15"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Точность контурной резки
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами профессиональный режущий плоттер (каттер) Roland CAMM-1 Pro.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Это высокоточное оборудование, предназначенное для сквозной и контурной резки
+  различных рулонных и листовых материалов.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Устройство оснащено прецизионным цифровым сервоприводом, обеспечивающим
+  идеальную повторяемость сложных геометрических форм.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Плоттер используется для создания наклеек, масок и декоративных элементов.
+</div>]]></data>
+  <data name="en_gallerypicture_title16"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption16"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Лазерный станок с ЧПУ
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Основной рабочий инструмент лаборатории —
+  профессиональный лазерный гравировальный станок.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Установка оснащена просторной рабочей зоной с реечным (ламельным) столом,
+  предназначенным для минимизации обратного отражения луча.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Откидная защитная крышка с обзорными окнами позволяет безопасно наблюдать за
+  процессом.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Пневматические упоры обеспечивают удобство при загрузке заготовок.
+</div>]]></data>
+  <data name="en_gallerypicture_title27"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption27"><![CDATA[]]></data>
+  <data name="en_gallerypicture_title17"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption17"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Компрессорная станция Roson
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Это компрессорная установка профессиональной серии <strong>Roson</strong>.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Она размещена в специальном звукоизоляционном коробе, обшитом акустическим
+  поролоном с «пирамидальной» структурой для минимизации шума и вибраций.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Установка оснащена манометрами для контроля давления и системой фильтрации
+  воздуха.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Компрессор обеспечивает подачу сжатого воздуха для работы пневматических
+  инструментов и оборудования.
+</div>]]></data>
+  <data name="en_gallerypicture_title18"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption18"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Гравировка на стекле
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот объект представляет собой серию прозрачных панелей (акриловых или
+  стеклянных), на которые методом лазерной гравировки нанесены
+  детальные изображения цветов и растений.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Лазерный луч с высокой точностью испаряет микроскопический слой материала,
+  создавая матовый белый контур, особенно эффектно выглядящий на прозрачном
+  фоне.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  На панелях можно рассмотреть тончайшие линии лепестков, прожилки листьев и
+  сложные соцветия.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Благодаря свойствам материала, гравировка кажется объёмной и «светящейся»
+  изнутри, особенно если на грани панелей падает направленный свет.
+</div>]]></data>
+  <data name="en_gallerypicture_title19"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption19"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Вертикальная ферма
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот экспонат представляет собой
+  многоярусную стеллажную установку для выращивания растений в
+  контролируемой среде.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Конструкция оснащена специализированным светодиодным освещением с розовым
+  спектром («фитосвет»), оптимальным для фотосинтеза.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  На полках размещены лотки с различными культурами — от микрозелени до
+  декоративных трав.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Вертикальная ферма — пример эффективного использования пространства для
+  выращивания зелени в городе.
+</div>]]></data>
+  <data name="en_gallerypicture_title20"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption20"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Участок 3D-прототипирования
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами высокотехнологичная рабочая зона, укомплектованная оборудованием
+  для различных типов 3D-печати.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong
+    >На лабораторном столе представлены два основных типа установок:</strong
+  >
+  фотополимерные принтеры (Anycubic) — устройства с характерными жёлтыми
+  защитными колпаками.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>FDM-принтер (MakerBot):</strong> классическая установка для печати
+  методом послойного наплавления пластиковой нити.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Пространство заполнено результатами инженерного творчества: от геометрических
+  примитивов и конусов до сложных архитектурных элементов.
+</div>]]></data>
+  <data name="en_gallerypicture_title21"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption21"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Промышленный 3D-принтер закрытого типа
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами внушительная установка для аддитивного производства —
+  3D-принтер в специализированном закрытом термокожухе.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Корпус выполнен из чёрного конструкционного материала с распашными дверцами,
+  обеспечивающими лёгкий доступ к рабочей камере.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  В верхней части видна печатающая головка (экструдер) с системой охлаждения.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Массивная конструкция подчёркивает стабильность устройства при печати крупных
+  объектов.
+</div>]]></data>
+  <data name="en_gallerypicture_title22"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption22"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Вакуумная дегазация: Камера VLS-Engineering
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот сверкающий стальной цилиндр —
+вакуумная камера от VLS-Engineering.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Устройство предназначено для удаления пузырьков воздуха из вязких материалов,
+  таких как силиконы, полиуретаны или эпоксидные смолы.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Камера оснащена герметичной прозрачной крышкой и системой клапанов для
+  контроля давления.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Дегазация обеспечивает высокое качество и прочность готовых изделий из
+  композитных материалов.
+</div>
+]]></data>
+  <data name="en_gallerypicture_title23"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption23"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Вытяжной портал
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами специализированный вытяжной шкаф портального типа,
+  подвешенный на стальных цепях над рабочим столом.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Установка предназначена для локального удаления паров, газов и мелкодисперсной
+  пыли, возникающих при проведении работ.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Корпус шкафа имеет характерный наклонный козырёк для эффективного захвата
+  восходящих потоков воздуха.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  На боковой панели нанесён декоративный паттерн в виде кругов, что придаёт
+  промышленному объекту творческий вид.
+</div>]]></data>
+  <data name="en_gallerypicture_title24"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption24"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Станки JET
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот сегмент представляет собой зону для
+  чистовой механической обработки деталей.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Здесь установлены компактные вертикально-сверлильные станки, включая модель
+  марки JET.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Оборудование оснащено защитными экранами и удобными рукоятками для точной
+  подачи сверла.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  На рабочем столе рядом со станками расположен набор свёрл различного диаметра
+  в органайзере.
+</div>]]></data>
+  <data name="en_gallerypicture_title25"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption25"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Универсальный слесарный пост
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Важнейший узел для финишной обработки готовых изделий</strong>.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Рабочая зона организована на синем металлическом верстаке с перфорированной
+  панелью для инструмента.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Здесь установлена электрическая точильно-шлифовальная машина (наждак) для
+  грубой обработки кромок и подгонки деталей.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Рядом расположены тиски для закрепления заготовок при ручной обработке.
+</div>
+]]></data>
+  <data name="en_gallerypicture_title26"><![CDATA[]]></data>
+  <data name="en_gallerypicture_caption26"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Портальный фрезерный станок с ЧПУ
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами широкоформатный
+  
+    >фрезерно-гравировальный станок с числовым программным управлением
+    (ЧПУ).
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Устройство имеет портальную конструкцию: подвижная балка перемещается над
+  массивным рабочим столом, на котором закреплена заготовка из древесного
+  материала.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  В центре расположен шпиндель — высокоскоростной двигатель, который удерживает
+  фрезу и выполняет механическую обработку поверхности.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  На рабочем столе видны результаты работы: выфрезерованные декоративные панели
+  с параллельными желобами и сложные узоры.
+</div>]]></data>
+  <data name="en_gallery2play_text"><![CDATA[Play / Pause]]></data>
+  <data name="en_gallery2navprev_text"><![CDATA[Previous]]></data>
+  <data name="en_gallery2navnext_text"><![CDATA[Next]]></data>
+  <data name="en_gallery2close_text"><![CDATA[Close]]></data>
+  <data name="en_gallery2picture_title0"><![CDATA[]]></data>
+  <data name="en_gallery2picture_caption0"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Интеллектуальный конструктор: витрина Квантумов
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот стеллаж — живая панорама образовательной экосистемы где
+  каждая ячейка представляет собой отдельную лабораторию («квантум») идей и
+  решений.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Он демонстрирует междисциплинарный подход, объединяя проекты из совершенно
+  разных областей знаний — от экономики и архитектуры до биологии и точной
+  механики.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>На полках представлены:</strong> архитектура и диорамостроение —
+  детализированная диорама панорамы Санкт-Петербурга и макеты зданий.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Экономика и логистика:</strong> специализированный «Экономический
+  конструктор» и игровые наборы для моделирования процессов.
+</div>]]></data>
+  <data name="en_gallery2picture_title1"><![CDATA[]]></data>
+  <data name="en_gallery2picture_caption1"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Архив открытий: Тематический адвент-календарь
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами интерактивный объект, выполненный в форме классического домика с ячейками. Этот экспонат — симбиоз
+  системы хранения и игрового элемента.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Он состоит из 12 нумерованных выдвижных ящиков, каждый из которых скрывает
+  определённый артефакт, задачу или учебный материал.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Особое внимание привлекает верхний ярус, где под прозрачным сводом расположена
+  миниатюрная панорама с мировыми архитектурными шедеврами.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Объект изготовлен из дерева с применением лазерной резки и гравировки, а
+  изящная фурнитура придаёт ему вид антикварного аптечного шкафа.
+</div>]]></data>
+  <data name="en_gallery2picture_title2"><![CDATA[]]></data>
+  <data name="en_gallery2picture_caption2"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Эко-баланс: игровая модель устойчивого развития
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот экспонат представляет собой
+ интерактивную настольную стратегию, созданную для
+  моделирования экологических и экономических процессов.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами — физическое воплощение концепции «умного города» или
+  эко-поселения, где каждый элемент игрового поля (гексагон) символизирует
+  определённый тип ресурса.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Макет выполнен с использованием технологий высокоточной резки и модульного
+  проектирования.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Гексагональная структура:</strong> использование шестиугольников
+  позволяет создавать бесконечное множество конфигураций игрового поля, имитируя
+  естественные природные структуры.
+</div>
+]]></data>
+  <data name="en_gallery2picture_title3"><![CDATA[]]></data>
+  <data name="en_gallery2picture_caption3"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Биологическая вселенная: от текстуры к функции
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами комплексный учебный макет, представляющий собой синтез
+  естественнонаучных знаний и технологий цифрового производства.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Центральная часть композиции — интерактивная платформа с тактильными моделями
+  биологических объектов различного масштаба и природы.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Экспонат демонстрирует:</strong> сравнительную морфологию —
+  полусферические модели, воспроизводящие сложную поверхность различных тканей.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Наномасштаб:</strong> стилизованная модель ДНК, напечатанная на
+  3D-принтере, показывающая фундаментальную основу жизни.
+</div>
+]]></data>
+  <data name="en_gallery2picture_title4"><![CDATA[]]></data>
+  <data name="en_gallery2picture_caption4"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Многослойный Петербург: архитектурная перспектива
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами художественная диорама —
+  собирательный образ архитектурного величия Санкт-Петербурга.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Экспонат выполнен в технике многослойного макетирования: классические виды
+  города — Петропавловский собор, Исаакиевский собор и Спас на Крови — выстроены
+  в глубокую пространственную композицию.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Каждый слой диорамы отделён от другого, что создаёт эффект реального объёма и
+  «воздуха» внутри рамы.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Нижний ярус украшает изображение набережной с проходящим по Неве теплоходом,
+  придавая статичному макету динамику городской жизни.
+</div>]]></data>
+  <data name="en_gallery3play_text"><![CDATA[Play / Pause]]></data>
+  <data name="en_gallery3navprev_text"><![CDATA[Previous]]></data>
+  <data name="en_gallery3navnext_text"><![CDATA[Next]]></data>
+  <data name="en_gallery3close_text"><![CDATA[Close]]></data>
+  <data name="en_gallery3picture_title0"><![CDATA[]]></data>
+  <data name="en_gallery3picture_caption0"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004A7C;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Трансформатор Теслы
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Перед вами один из самых зрелищных физических приборов —
+  резонансный трансформатор, производящий высокое напряжение
+  высокой частоты.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Установка размещена на специализированном лабораторном столе с усиленным
+  каркасом и декоративными элементами в индустриальном стиле.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Конструкция включает в себя:</strong> первичную и вторичную катушки,
+  медную обмотку на диэлектрическом основании, создающую мощное электромагнитное
+  поле.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  <strong>Тороид:</strong> массивный алюминиевый терминал в верхней части,
+  предназначенный для накопления заряда и формирования эффектных искровых
+  разрядов.
+</div>
+]]></data>
+  <data name="en_gallery3picture_title1"><![CDATA[]]></data>
+  <data name="en_gallery3picture_caption1"><![CDATA[<div style="font-size: 30px; font-weight: 700; color: #004A7C; margin-bottom: 22px; line-height: 1.25;">
+  Резонансный трансформатор
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px;">
+  Перед вами — один из самых мощных и зрелищных приборов в коллекции, предназначенный для изучения электромагнетизма.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px;">
+  Это резонансный трансформатор, способный генерировать высокое напряжение высокой частоты. Установка выполнена в открытом дизайне, что позволяет детально изучить её внутреннее устройство.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px;">
+  <strong>Конструкция включает:</strong> индукционную систему — медную катушку на диэлектрическом основании, создающую мощное магнитное поле.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px;">
+  <strong>Верхний терминал (тороид):</strong> выполненный из гофрированного алюминия, он служит для накопления заряда и создания эффектных стримеров.
+</div>]]></data>
+  <data name="en_gallery3picture_title2"><![CDATA[]]></data>
+  <data name="en_gallery3picture_caption2"><![CDATA[<div
+  style="
+    font-size: 30px;
+    font-weight: 700;
+    color: #004a7c;
+    margin-bottom: 22px;
+    line-height: 1.25;
+  "
+>
+  Блок управления и мониторинга
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Этот экспонат представляет собой высокотехнологичный блок управления и
+  мониторинга, выполненный в эстетике прозрачного конструктивизма.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Модуль является «мозгом» установки Теслы, отвечая за точную настройку частот и
+  безопасное распределение энергии. Корпус изготовлен из многослойного
+  прозрачного акрила.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Особое внимание привлекают гибкие изолированные проводники янтарного цвета,
+  соединяющие различные узлы системы.
+</div>
+
+<div style="font-size: 18px; margin-bottom: 18px">
+  Рядом с прибором расположена информационная панель с биографией Николы Теслы,
+  подчёркивающая преемственность идей великого изобретателя в современных
+  образовательных проектах.
+</div>]]></data>
+  <data name="en_gallery5close_text"><![CDATA[Close]]></data>
+  <data name="en_gallery4picture_title0"><![CDATA[]]></data>
+  <data name="en_gallery4picture_caption0"><![CDATA[]]></data>
+
+
+  <data name="en_vr_setup_hmd0"><![CDATA[SELECT YOUR HMD]]></data>
+  <data name="en_vr_setup_advanced"><![CDATA[ADVANCED SETTINGS]]></data>
+  <data name="en_vr_setup_title"><![CDATA[WEB VR SETTINGS]]></data>
+  <data name="en_vr_setup_dvn1"><![CDATA[Device:]]></data>
+  <data name="en_vr_setup_siz1"><![CDATA[Screen size:]]></data>
+  <data name="en_vr_setup_ipd1"><![CDATA[IPD:]]></data>
+  <data name="en_vr_setup_hmd1"><![CDATA[HMD:]]></data>
+  <data name="en_vr_setup_hmd3"><![CDATA[Customize]]></data>
+  <data name="en_vr_setup_cal"><![CDATA[Calibrate gyroscope]]></data>
+  <data name="en_vr_setup_sav"><![CDATA[SAVE]]></data>
+  <data name="en_vr_setup_rst"><![CDATA[RESET]]></data>
+  <data name="en_vr_setup_simple"><![CDATA[SIMPLE]]></data>
+  <data name="en_vr_setup_cls"><![CDATA[CLOSE]]></data>
+  <data name="en_vr_setup_m31"><![CDATA[HMD SETTINGS]]></data>
+  <data name="en_vr_setup_fov1"><![CDATA[FOV:]]></data>
+  <data name="en_vr_setup_dst1"><![CDATA[Distortion:]]></data>
+  <data name="en_vr_setup_d2tx"><![CDATA[Distortion 2:]]></data>
+  <data name="en_vr_setup_vig1"><![CDATA[Vignette:]]></data>
+  <data name="en_vr_setup_cac1"><![CDATA[Chromatic aberration:]]></data>
+  <data name="en_vr_setup_olp1"><![CDATA[Overlap:]]></data>
+  <data name="en_vr_setup_m35"><![CDATA[RETURN]]></data>
+  <data name="en_vr_setup_cb1"><![CDATA[GYROSCOPE]]></data>
+  <data name="en_vr_setup_cb2"><![CDATA[Place the device on a flat and[br]stable surface and tab CALIBRATE[br]to correct a gyroscope drifting.]]></data>
+  <data name="en_vr_setup_cb3"><![CDATA[CALIBRATE]]></data>
+  <data name="en_vr_setup_cb4"><![CDATA[RESET]]></data>
+  <data name="en_vr_setup_cb5"><![CDATA[RETURN]]></data>
+  <data name="en_vr_setup_cb6"><![CDATA[Calibrating...]]></data>
+  <data name="en_vr_setup_cb7"><![CDATA[Successful calibration]]></data>
+  <data name="en_vr_setup_cb8"><![CDATA[Calibration failed]]></data>
+  <data name="en_vr_setup_unavailable"><![CDATA[VR mode[br]is unavailable on your device]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>
