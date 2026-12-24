@@ -18,6 +18,35 @@ html, body, #container, #tourDIV, #panoDIV {
   -webkit-user-select: none;
   user-select: none;
 }
+
+@media only screen and (max-width: 768px) {
+  .kolorBox, .ui-dialog {
+    max-width: 90vw !important;
+    left: 5vw !important;
+    box-sizing: border-box !important;
+  }
+  .kolorBox-content, .ui-dialog-content {
+    max-width: 100% !important;
+    max-height: 75vh !important;
+    overflow-y: auto !important;
+    padding: 10px 12px !important;
+    font-size: 13px !important;
+    line-height: 1.35 !important;
+    word-wrap: break-word !important;
+    box-sizing: border-box !important;
+  }
+  .kolorBox-content *, .ui-dialog-content * {
+    max-width: 100% !important;
+    font-size: 13px !important;
+    line-height: 1.35 !important;
+    white-space: normal !important;
+    word-wrap: break-word !important;
+  }
+  .kolorBox h1, .kolorBox h2, .kolorBox h3, .ui-dialog-title {
+    font-size: 15px !important;
+    line-height: 1.25 !important;
+  }
+}
 </style>
 <script src="indexdata/lib/jquery-2.1.1.min.js"></script>
 <link href="indexdata/lib/jquery-ui-1.11.1/jquery-ui.min.css" rel="stylesheet" />
@@ -32,6 +61,44 @@ function fixHeight() {
   window.scrollTo(0, 0);
 }
 
+function fixTextBoxes(k) {
+  if (!k) return;
+  var w = window.innerWidth || document.documentElement.clientWidth;
+  if (w > 768) return;
+
+  var stageW = k.get("stagewidth") || w;
+  var maxFrameW = Math.floor(stageW * 0.88);
+  var maxTextW = maxFrameW - 28;
+  var c = k.get("layer.count");
+
+  for (var i = 0; i < c; i++) {
+    var ltype = String(k.get("layer[" + i + "].type") || "");
+    var lurl = String(k.get("layer[" + i + "].url") || "");
+    var lhtml = String(k.get("layer[" + i + "].html") || "");
+    var lw = parseFloat(k.get("layer[" + i + "].width"));
+    var lpw = parseFloat(k.get("layer[" + i + "].pixelwidth"));
+
+    var isText = (ltype === "text" || lurl.indexOf("textfield") !== -1 || lhtml.length > 0);
+
+    if (isText) {
+      k.set("layer[" + i + "].wordwrap", true);
+      k.set("layer[" + i + "].autowidth", false);
+      k.set("layer[" + i + "].autoheight", true);
+      if ((!isNaN(lw) && lw > maxTextW) || (!isNaN(lpw) && lpw > maxTextW)) {
+        k.set("layer[" + i + "].width", maxTextW);
+      }
+      if (lhtml && lhtml.indexOf("font-size") !== -1) {
+        var newHtml = lhtml
+          .replace(/font-size\s*:\s*(2[0-9]|3[0-9]|4[0-9])px/gi, "font-size:16px")
+          .replace(/font-size\s*:\s*(1[5-9])px/gi, "font-size:13px");
+        if (newHtml !== lhtml) k.set("layer[" + i + "].html", newHtml);
+      }
+    } else if ((!isNaN(lw) && lw > maxFrameW && lw < stageW * 0.98) || (!isNaN(lpw) && lpw > maxFrameW && lpw < stageW * 0.98)) {
+      k.set("layer[" + i + "].width", maxFrameW);
+    }
+  }
+}
+
 function adaptMobile(k) {
   if (!k || !k.get("device.mobile")) return;
   var w = window.innerWidth || document.documentElement.clientWidth;
@@ -40,6 +107,7 @@ function adaptMobile(k) {
   k.set("control.touchfriction", 0.87);
   if (k.get("view.fov") < 100) k.set("view.fov", 105);
   k.set("view.fovmax", 120);
+  fixTextBoxes(k);
 }
 
 jQuery(document).ready(function() {
@@ -57,6 +125,13 @@ jQuery(document).ready(function() {
     }, 200);
   });
   setTimeout(fixHeight, 10);
+
+  setInterval(function() {
+    if (window.innerWidth <= 768) {
+      var p = document.getElementById('krpanoSWFObject');
+      if (p && p.get) fixTextBoxes(p);
+    }
+  }, 400);
 });
 
 function accessWebVr(s, t) {
