@@ -9,54 +9,65 @@
 <style>
 * { padding: 0; margin: 0; box-sizing: border-box; }
 html, body, #container, #tourDIV, #panoDIV {
-height: 100%;
-width: 100%;
-overflow: hidden;
-background: #000;
-position: relative;
-touch-action: none;
--webkit-user-select: none;
-user-select: none;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+  position: relative;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 @media only screen and (max-width: 768px) {
-.kolorBox, .kolorBox-content, .ui-dialog, .ui-dialog-content,
-#kolorBox, div[id*="description"], div[id*="info"], div[class*="box"] {
-max-width: 92vw !important;
-width: auto !important;
-left: 4vw !important;
-right: 4vw !important;
-box-sizing: border-box !important;
-}
+  #tourDIV > div:not(#panoDIV) {
+    max-width: 92vw !important;
+    left: 4vw !important;
+    right: 4vw !important;
+    box-sizing: border-box !important;
+    padding: 12px 14px !important;
+  }
 
-.kolorBox *, .ui-dialog-content *,
-div[id*="description"] *, div[id*="info"] * {
-max-width: 100% !important;
-box-sizing: border-box !important;
-white-space: normal !important;
-word-wrap: break-word !important;
-overflow-wrap: break-word !important;
-font-size: 14px !important;
-line-height: 1.35 !important;
-}
+  #tourDIV > div:not(#panoDIV) div,
+  #tourDIV > div:not(#panoDIV) p,
+  #tourDIV > div:not(#panoDIV) span,
+  #tourDIV > div:not(#panoDIV) li,
+  .kolorBox, .kolorBox-content, .ui-dialog, .ui-dialog-content {
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    white-space: normal !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+    font-size: 14px !important;
+    line-height: 1.35 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
 
-.kolorBox h1, .kolorBox h2, .kolorBox h3, .ui-dialog-title {
-font-size: 16px !important;
-line-height: 1.25 !important;
-margin-bottom: 6px !important;
-}
+  #tourDIV > div:not(#panoDIV) h1,
+  #tourDIV > div:not(#panoDIV) h2,
+  #tourDIV > div:not(#panoDIV) h3,
+  .kolorBox h1, .kolorBox h2, .kolorBox h3, .ui-dialog-title {
+    font-size: 18px !important;
+    line-height: 1.25 !important;
+    margin-bottom: 10px !important;
+    white-space: normal !important;
+    word-wrap: break-word !important;
+  }
 
-.kolorBox-content, .ui-dialog-content {
-max-height: 75vh !important;
-overflow-y: auto !important;
--webkit-overflow-scrolling: touch !important;
-padding: 10px !important;
-}
+  #tourDIV > div:not(#panoDIV) {
+    max-height: 76vh !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
 
-.kolorBox img, .ui-dialog-content img {
-height: auto !important;
-max-width: 100% !important;
-}
+  #tourDIV > div:not(#panoDIV) img {
+    height: auto !important;
+    max-width: 100% !important;
+  }
 }
 </style>
 <script src="indexdata/lib/jquery-2.1.1.min.js"></script>
@@ -67,129 +78,129 @@ max-width: 100% !important;
 <script src="indexdata/graphics/KolorBootstrap.js"></script>
 <script>
 function fixHeight() {
-var h = window.innerHeight jQuery(window).height() '100%';
-jQuery('html, body, #container, #tourDIV, #panoDIV').css('height', h);
-window.scrollTo(0, 0);
+  var h = window.innerHeight  jQuery(window).height()  '100%';
+  jQuery('html, body, #container, #tourDIV, #panoDIV').css('height', h);
+  window.scrollTo(0, 0);
 }
 
 function adaptMobile(k) {
-if (!k || !k.get("device.mobile")) return;
-var w = window.innerWidth || document.documentElement.clientWidth;
-k.set("stagescale", w < 400 ? 0.75 : 0.85);
-k.set("control.touchtype", "drag2d");
-k.set("control.touchfriction", 0.87);
-if (k.get("view.fov") < 100) k.set("view.fov", 105);
-k.set("view.fovmax", 120);
+  if (!k || !k.get("device.mobile")) return;
+  var w = window.innerWidth || document.documentElement.clientWidth;
+  k.set("stagescale", w < 400 ? 0.72 : 0.82);
+  k.set("control.touchtype", "drag2d");
+  k.set("control.touchfriction", 0.87);
+  if (k.get("view.fov") < 100) k.set("view.fov", 105);
+  k.set("view.fovmax", 120);
 
-var maxBoxW = Math.floor(w * 0.90);
-var c = k.get("layer.count");
-for (var i = 0; i < c; i++) {
-var ltype = k.get("layer[" + i + "].type");
-var lurl = String(k.get("layer[" + i + "].url") || "");
-var lw = parseFloat(k.get("layer[" + i + "].width"));
-var lpw = parseFloat(k.get("layer[" + i + "].pixelwidth"));
+  var maxBoxW = Math.floor(w * 0.88);
+  var c = k.get("layer.count");
+  for (var i = 0; i < c; i++) {
+    var ltype = k.get("layer[" + i + "].type");
+    var lurl = String(k.get("layer[" + i + "].url") || "");
+    var lw = parseFloat(k.get("layer[" + i + "].width"));
+    var lpw = parseFloat(k.get("layer[" + i + "].pixelwidth"));
 
-if ((!isNaN(lw) && lw > maxBoxW) || (!isNaN(lpw) && lpw > maxBoxW)) {
-k.set("layer[" + i + "].width", maxBoxW);
-}
+    if ((!isNaN(lw) && lw > maxBoxW) || (!isNaN(lpw) && lpw > maxBoxW)) {
+      k.set("layer[" + i + "].width", maxBoxW);
+    }
 
-if (ltype === "text" || lurl.indexOf("textfield") !== -1) {
-k.set("layer[" + i + "].wordwrap", true);
-k.set("layer[" + i + "].autowidth", false);
-k.set("layer[" + i + "].autoheight", true);
-if (!isNaN(lw) && lw > maxBoxW - 16) {
-k.set("layer[" + i + "].width", maxBoxW - 16);
+    if (ltype === "text" || lurl.indexOf("textfield") !== -1) {
+      k.set("layer[" + i + "].wordwrap", true);
+      k.set("layer[" + i + "].autowidth", false);
+      k.set("layer[" + i + "].autoheight", true);
+      if (!isNaN(lw) && lw > maxBoxW - 24) {
+        k.set("layer[" + i + "].width", maxBoxW - 24);
+      }
+    }
+  }
 }
-}
-}
-}
-
-jQuery(document).ready(function() {
-window.addEventListener("load", fixHeight);
-window.addEventListener("resize", function() {
-fixHeight();
-var p = document.getElementById('krpanoSWFObject');
-if (p && p.get) adaptMobile(p);
+  jQuery(document).ready(function() {
+  window.addEventListener("load", fixHeight);
+  window.addEventListener("resize", function() {
+    fixHeight();
+    var p = document.getElementById('krpanoSWFObject');
+    if (p && p.get) adaptMobile(p);
+  });
+  window.addEventListener("orientationchange", function() {
+    setTimeout(function() {
+      fixHeight();
+      var p = document.getElementById('krpanoSWFObject');
+      if (p && p.get) adaptMobile(p);
+    }, 200);
+  });
+  setTimeout(fixHeight, 10);
 });
-window.addEventListener("orientationchange", function() {
-setTimeout(function() {
-fixHeight();
-var p = document.getElementById('krpanoSWFObject');
-if (p && p.get) adaptMobile(p);
-}, 200);
-});
-setTimeout(fixHeight, 10);
-});
-  function accessWebVr(s, t) {
-unloadPlayer();
-eventUnloadPlugins();
-loadPlayer(true, s, t);
+
+function accessWebVr(s, t) {
+  unloadPlayer();
+  eventUnloadPlugins();
+  loadPlayer(true, s, t);
 }
 
 function accessStdVr(s, t) {
-unloadPlayer();
-resetValuesForPlugins();
-loadPlayer(false, s, t);
+  unloadPlayer();
+  resetValuesForPlugins();
+  loadPlayer(false, s, t);
 }
 
 function loadPlayer(vr, s, t) {
-if (vr) {
-embedpano({
-id: "krpanoSWFObject",
-xml: "indexdata/index_vr.xml",
-target: "panoDIV",
-passQueryParameters: true,
-bgcolor: "#000000",
-html5: "only+webgl",
-mobilescale: 1.0,
-focus: false,
-vars: { skipintro: true, norotation: true, startscene: s, starttime: t }
-});
-} else {
-embedpano({
-id: "krpanoSWFObject",
-xml: "indexdata/index.xml",
-swf: "indexdata/index.swf",
-target: "panoDIV",
-passQueryParameters: true,
-bgcolor: "#000000",
-focus: false,
-html5: "only+webgl",
-mobilescale: 1.0,
-vars: { startscene: s, starttime: t },
-onready: function(k) {
-adaptMobile(k);
-k.set("events[mp].keep", true);
-k.set("events[mp].onnewpano", function() { adaptMobile(k); });
-k.set("events[mp].onclick", function() { setTimeout(function() { adaptMobile(k); }, 100); });
-}
-});
-}
-if (top.location === self.location) kpanotour.Focus.applyFocus();
+  if (vr) {
+    embedpano({
+      id: "krpanoSWFObject",
+      xml: "indexdata/index_vr.xml",
+      target: "panoDIV",
+      passQueryParameters: true,
+      bgcolor: "#000000",
+      html5: "only+webgl",
+      mobilescale: 1.0,
+      focus: false,
+      vars: { skipintro: true, norotation: true, startscene: s, starttime: t }
+    });
+  } else {
+    embedpano({
+      id: "krpanoSWFObject",
+      xml: "indexdata/index.xml",
+      swf: "indexdata/index.swf",
+      target: "panoDIV",
+      passQueryParameters: true,
+      bgcolor: "#000000",
+      focus: false,
+      html5: "only+webgl",
+      mobilescale: 1.0,
+      vars: { startscene: s, starttime: t },
+      onready: function(k) {
+        adaptMobile(k);
+        k.set("events[mp].keep", true);
+        k.set("events[mp].onnewpano", function() { adaptMobile(k); });
+        k.set("events[mp].onclick", function() { setTimeout(function() { adaptMobile(k); }, 100); });
+      }
+    });
+  }
+  if (top.location === self.location) kpanotour.Focus.applyFocus();
 }
 
 function unloadPlayer() {
-if (jQuery('#krpanoSWFObject')) removepano('krpanoSWFObject');
+  if (jQuery('#krpanoSWFObject')) removepano('krpanoSWFObject');
 }
 
 function getCurrentTourPlayer() {
-return document.getElementById('krpanoSWFObject');
+  return document.getElementById('krpanoSWFObject');
 }
 </script>
 </head>
 <body>
 <div id="container">
-<div id="tourDIV">
-<div id="panoDIV"></div>
-<script src="indexdata/index.js"></script>
-<script>
-if (window.location.search.toLowerCase().indexOf("vr") !== -1) {
-accessWebVr();
-} else {
-accessStdVr();
-}
-</script>
-</div>
+  <div id="tourDIV">
+    <div id="panoDIV"></div>
+    <script src="indexdata/index.js"></script>
+    <script>
+      if (window.location.search.toLowerCase().indexOf("vr") !== -1) {
+        accessWebVr();
+      } else {
+        accessStdVr();
+      }
+    </script>
+  </div>
 </div>
 </body>
 </html>
